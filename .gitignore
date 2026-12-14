@@ -1,0 +1,17 @@
+
+# ESP-IDF build
+build/
+
+# Managed components
+managed_components/
+
+# Generated configuration
+sdkconfig
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+*.tmp
