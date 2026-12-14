@@ -254,7 +254,7 @@ static void master_operation_func(void *arg)
     } else {
         ESP_LOGE(TAG, "Alarm is not triggered after %u retries.", MASTER_MAX_RETRY);
     }
-    ESP_LOGI(TAG, "OK Bye!");
+    ESP_LOGI(TAG, "Destroy master...");
     ESP_ERROR_CHECK(mbc_master_destroy());
 }
 
